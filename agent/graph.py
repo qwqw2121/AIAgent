@@ -11,6 +11,8 @@ from datetime import datetime, timezone
 from dotenv import load_dotenv
 import aiosqlite
 from langgraph.checkpoint.sqlite.aio import AsyncSqliteSaver
+from langfuse import get_client
+from agent.tracing import trace_request, finish_trace
 
 project_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if project_root not in sys.path:
@@ -555,29 +557,31 @@ async def _make_async_checkpointer():
 async def run_agent(question: str, thread_id: str) -> dict:
     """返回 {"answer": str, "stop_reason": str}，stop_reason 便于埋点统计各停止条件的触发率"""
     t0 = time.perf_counter()
-    try:
-        r = await asyncio.wait_for(
-            app.ainvoke(
-                {"messages": [HumanMessage(content=question)]},
-                config={
-                    "configurable": {"thread_id": thread_id},
-                    "recursion_limit": RECURSION_LIMIT,
-                },
-            ),
-            timeout=REQUEST_TIMEOUT,
-        )
-        last = r["messages"][-1]
-        reason = (last.additional_kwargs or {}).get("stop_reason", "normal")
-        result = {"answer": _text(last.content), "stop_reason": reason}
-    except GraphRecursionError:
-        result = {"answer": "这个问题我查了几轮仍没拿到可靠结果，请换个说法或缩小范围再试。",
-                  "stop_reason": "recursion_limit"}
-    except asyncio.TimeoutError:
-        result = {"answer": "处理超时，请稍后重试。", "stop_reason": "request_timeout"}
-    except Exception as e:
-        traceback.print_exc()
-        result = {"answer": "服务暂时出了点问题，请稍后重试。",
-                  "stop_reason": f"error:{type(e).__name__}"}
+    with trace_request(question, thread_id, "run_agent") as (root, handler):
+        try:
+            r = await asyncio.wait_for(
+                app.ainvoke(
+                    {"messages": [HumanMessage(content=question)]},
+                    config={
+                        "configurable": {"thread_id": thread_id},
+                        "recursion_limit": RECURSION_LIMIT,
+                    },
+                ),
+                timeout=REQUEST_TIMEOUT,
+            )
+            last = r["messages"][-1]
+            reason = (last.additional_kwargs or {}).get("stop_reason", "normal")
+            result = {"answer": _text(last.content), "stop_reason": reason}
+        except GraphRecursionError:
+            result = {"answer": "这个问题我查了几轮仍没拿到可靠结果，请换个说法或缩小范围再试。",
+                    "stop_reason": "recursion_limit"}
+        except asyncio.TimeoutError:
+            result = {"answer": "处理超时，请稍后重试。", "stop_reason": "request_timeout"}
+        except Exception as e:
+            traceback.print_exc()
+            result = {"answer": "服务暂时出了点问题，请稍后重试。",
+                    "stop_reason": f"error:{type(e).__name__}"}
+        finish_trace(root, result["answer"], result["stop_reason"])
     print(f"📊 stop_reason={result['stop_reason']} 耗时={time.perf_counter() - t0:.1f}s")
     return result
 
@@ -654,8 +658,8 @@ async def close_agent():
     if _checkpointer_conn:
         await _checkpointer_conn.close()
         _checkpointer_conn = None
-
-
+    get_client().shutdown()
+    
 async def main():
     print("🚀 启动 Agent ...\n")
     await init_agent()
