@@ -1,3 +1,8 @@
+'''
+1. 创建一个名为 news-agent 的根 Span。
+2. 通过 propagate_attributes 设置 Trace 名称、Session ID 和 Tag。
+3. 创建 Langfuse 的 LangChain CallbackHandler。
+'''
 from contextlib import contextmanager
 from langfuse import get_client, propagate_attributes
 from langfuse.langchain import CallbackHandler

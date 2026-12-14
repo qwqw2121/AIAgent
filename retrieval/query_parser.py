@@ -58,18 +58,41 @@ def parse_query(query: str) -> dict:
     end = None
     matched = None
 
-    # 1. 明确年月：2026年10月、2026-10
-    m = re.search(r"(\d{4})年(\d{1,2})月", q)
+    # 1. 明确日期：优先匹配年月日，再匹配年月
 
-    if not m:
-        m = re.search(r"(\d{4})-(\d{1,2})(?!\d)", q)
+    # YYYY-MM-DD 或 YYYY年MM月DD日
+    m = re.search(
+        r"(\d{4})-(\d{1,2})-(\d{1,2})|"
+        r"(\d{4})年(\d{1,2})月(\d{1,2})日",
+        q,
+    )
 
     if m:
-        year, month = map(int, m.groups())
+        if m.group(1):
+            year, month, day = map(int, m.groups()[:3])
+        else:
+            year, month, day = map(int, m.groups()[3:])
 
-        if 1 <= month <= 12:
-            start, end = _month_range(year, month)
+        try:
+            start = datetime(year, month, day, tzinfo=TIMEZONE)
+            end = start + timedelta(days=1)
             matched = m.group()
+        except ValueError:
+            pass
+
+    # YYYY-MM 或 YYYY年MM月
+    if start is None:
+        m = re.search(r"(\d{4})年(\d{1,2})月", q)
+
+        if not m:
+            m = re.search(r"(\d{4})-(\d{1,2})(?![-\d])", q)
+
+        if m:
+            year, month = map(int, m.groups())
+
+            if 1 <= month <= 12:
+                start, end = _month_range(year, month)
+                matched = m.group()
 
     # 2. 相对时间
     if start is None:

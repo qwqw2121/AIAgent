@@ -532,6 +532,7 @@ def build_graph(checkpointer):
 
 _checkpointer_conn = None
 async def _make_async_checkpointer():
+    global _checkpointer_conn   # 加这一行
     try:
         raw = (os.getenv("CHAT_MEMORY_DB_PATH") or "").strip()
         if not raw:
