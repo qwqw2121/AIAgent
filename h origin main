@@ -1,0 +1,21 @@
+[33m9405118[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m rag_case annotation
+ eval/datasets/agent_cases old.jsonl      |     28 [31m-[m
+ eval/datasets/cases.jsonl                |     28 [31m-[m
+ eval/datasets/rag_cases.jsonl            |     40 [32m+[m[31m-[m
+ eval/datasets/rag_cases_v1.jsonl         |     20 [32m+[m
+ eval/exports/news_20261215_190937.csv    | 177018 [32m+++++++++++[m
+ eval/{pool.md => pools/pool_v1.md}       |    184 [32m+[m[31m-[m
+ eval/pools/pool_v2.md                    |    395 [32m+[m
+ ...6\240\207\346\263\250\347\211\210.md" |    398 [32m+[m
+ .../results_agent_20261214_143004.json   |      0
+ .../results_agent_20261214_145616.json   |      0
+ .../results_agent_20261214_151844.json   |      0
+ ...esults_retrieval_20261215_172016.json |    795 [32m+[m
+ ...esults_retrieval_20261215_194705.json |    975 [32m+[m
+ .../results/retrieval/retrieval_20261215 |    111 [32m+[m
+ eval/retrieval_eval.py                   |     61 [32m+[m[31m-[m
+ eval/run_agent_eval.py                   |      2 [32m+[m[31m-[m
+ retrieval/hybrid_search.py               |      1 [32m+[m
+ storage/news.csv                         | 177018 [32m+++++++++++[m
+ test.py                                  |     24 [32m+[m[31m-[m
+ 19 files changed, 356918 insertions(+), 180 deletions(-)
