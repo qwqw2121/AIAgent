@@ -62,3 +62,7 @@ __pycache__/
 *.db-wal
 *.tar
 *.tar.gz
+storage/*.csv
+eval/exports/*.csv
+.env
+.xlsx

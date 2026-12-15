@@ -253,7 +253,7 @@ async def main():
     finally:
         await g.close_agent()
 
-    out_path = os.path.join(EVAL_DIR, f"results/results_agent_{time.strftime('%Y%m%d_%H%M%S')}.json")
+    out_path = os.path.join(EVAL_DIR, f"results/agent/results_agent_{time.strftime('%Y%m%d_%H%M%S')}.json")
     print(f"结果保存到: {out_path}")
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(rows, f, ensure_ascii=False, indent=2)

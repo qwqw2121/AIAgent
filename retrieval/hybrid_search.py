@@ -181,6 +181,7 @@ def _format(item: dict) -> dict:
         # requested：用户指定时间范围内
         # expanded_30d / expanded_90d：扩展时间范围补充
         "time_scope": item.get("time_scope", "unrestricted"),
+        "rerank_score": item.get("rerank_score"),
     }
 
 

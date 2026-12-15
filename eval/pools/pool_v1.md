@@ -1,23 +1,23 @@
 
 ## rag-001 大模型发布
 
-- 11576 | 突发！DeepSeek开放全家桶API
-- 11619 | Qwen4-Max
-- 1657 | Gemini 3.8 Flash and 3.8 Flash Cyber
-- 1732 | GPT-6 Astra: A new generation of intelligence
-- 3685 | Back to Claude
-- 4326 | GPT-6 and Intelligent UI for everyone
+- 11576 | 突发！DeepSeek开放全家桶API  
+- 11619 | Qwen4-Max  √
+- 1657 | Gemini 3.8 Flash and 3.8 Flash Cyber √
+- 1732 | GPT-6 Astra: A new generation of intelligence  √
+- 3685 | Back to Claude √
+- 4326 | GPT-6 and Intelligent UI for everyone √
 - 4377 | 曝高通启动全球裁员；上线 40 天，Muse 下载量突破 1000 万次；ChatGPT 上线幻灯片工具
-- 4679 | OpenAI begins rolling out GPT-6 Astra
+- 4679 | OpenAI begins rolling out GPT-6 Astra √
 - 6847 | Meta's new open-weight model targets local agentic AI
-- 7711 | Gemini 4 Carbon: Our next frontier model
-- 9528 | 字节跳动发布Seedream 5.5，上线豆包、豆包工作、即梦
-- 9553 | Meta releases Muse Ember, a new lightweight model for agent execution
+- 7711 | Gemini 4 Carbon: Our next frontier model √
+- 9528 | 字节跳动发布Seedream 5.5，上线豆包、豆包工作、即梦  √
+- 9553 | Meta releases Muse Ember, a new lightweight model for agent execution √
 
 ## rag-002 AI 芯片
 
-- 10495 | Google broadens its AI hardware portfolio with two new specialized chips
-- 10900 | With $720M round, Britain’s Fractile gets a leg up in the race for AI chips
+- 10495 | Google broadens its AI hardware portfolio with two new specialized chips  √
+- 10900 | With $720M round, Britain’s Fractile gets a leg up in the race for AI chips √
 - 11617 | AI 硬件能玩出多少新花样？这场黑客松正在寻找 20 支开发者团队
 - 11637 | Codex、Claude Code 都卷完了，居然还能跑出黑马？整个产品，现在都可以是一个提示词
 - 11638 | DeepSeek又来掀桌子了！官方App全套能力开放API，联网搜索价格不到OpenAI、Claude的8%
@@ -28,81 +28,85 @@
 - 11904 | Uber Eats重建搜索流水线，端到端延迟降低50%
 - 11906 | DigitalOcean Managed Agents为AI智能体提供托管云基础设施
 - 11907 | Docker Sandbox Kit规范：将AI智能体权限打包为OCI镜像
-- 3621 | AI 手机只是起点，高通要为智能体铺一条全栈技术路线
-- 4855 | Can Agents Design Better Chips with a Higher Level Abstraction?
-- 5053 | How OpenAI Used Its Own LLMs to Design Its Jalapeño Chip
-- 6042 | OpenAI Jalapeño: Better than Nvidia Blackwell
-- 6073 | Redwood: A Frontier AI Accelerator Designed, Verified, and Deployed from Scratch in 2 Weeks by AI
-- 6886 | AI Agent 正在改写 CPU 的价值：当 Token 变成行动，算力竞争不再只是拼 GPU
-- 7782 | 天数智芯公布天垓300实测数据：部分推理场景达到H200水平，端侧对标Thor T5000
-- 9017 | DeepSeek带火稀疏计算，国产芯片公司加速突围：这家公司又融近10亿
+- 3621 | AI 手机只是起点，高通要为智能体铺一条全栈技术路线 √
+- 4855 | Can Agents Design Better Chips with a Higher Level Abstraction? √
+- 5053 | How OpenAI Used Its Own LLMs to Design Its Jalapeño Chip √
+- 6042 | OpenAI Jalapeño: Better than Nvidia Blackwell √
+- 6073 | Redwood: A Frontier AI Accelerator Designed, Verified, and Deployed from Scratch in 2 Weeks by AI √
+- 6886 | AI Agent 正在改写 CPU 的价值：当  Token 变成行动，算力竞争不再只是拼 GPU √
+- 7782 | 天数智芯公布天垓300实测数据：部分推理场景达到H200水平，端侧对标Thor T5000  √
+- 9017 | DeepSeek带火稀疏计算，国产芯片公司加速突围：这家公司又融近10亿  √
 
 ## rag-003 AI Agent 框架
 
 - 11452 | Whose Agent Are You? Multi-Layer Fingerprinting and Attribution of Autonomous Web Agents
-- 11608 | Yelp AI 助手融合原生 UI 与服务端驱动 UI
+- 11608 | Yelp AI 助手融合原生 UI 与服务端驱动 UI  √
 - 11615 | Super Agent 进群：今年11.11，多了个会主动干活的"数字人队长"
 - 11617 | AI 硬件能玩出多少新花样？这场黑客松正在寻找 20 支开发者团队
-- 11637 | Codex、Claude Code 都卷完了，居然还能跑出黑马？整个产品，现在都可以是一个提示词
+- 11637 | Codex、Claude Code 都卷完了，居然还能跑出黑马？整个产品，现在都可以是一个提示词 √
 - 11638 | DeepSeek又来掀桌子了！官方App全套能力开放API，联网搜索价格不到OpenAI、Claude的8%
 - 11639 | 马斯克喊话“真男人自己管理内存”，三十年系统老将警告：Rust 也拦不住 AI 制造复杂性
 - 11641 | AI 写得快，谁来接住生产责任
 - 11888 | 黄仁勋被曝考虑重返英伟达担任CEO！其硅谷盟友正施压董事会；女子因拒绝给HR带咖啡被取消面试，BOSS直聘回应；李牧青出任AI公司联席CEO
 - 11904 | Uber Eats重建搜索流水线，端到端延迟降低50%
-- 11906 | DigitalOcean Managed Agents为AI智能体提供托管云基础设施
+- 11906 | DigitalOcean Managed Agents为AI智能体提供托管云基础设施  √
 - 11907 | Docker Sandbox Kit规范：将AI智能体权限打包为OCI镜像
-- 4433 | Donating Agent Skills to the Agentic AI Foundation
-- 4478 | Agent Lightning v1.0: A 3,500-Line Lightweight Agentic RL Framework for Training Agents with Real Harnesses
+- 4433 | Donating Agent Skills to the Agentic AI Foundation √
+- 4478 | Agent Lightning v1.0: A 3,500-Line Lightweight Agentic RL Framework for Training Agents with Real Harnesses  √
 - 4852 | Show HN: Geiger – See every AI agent on your machine and what it can touch
-- 4954 | Show HN: Aclif – Agent CLI framework: one grammar, canonical names across SaaS
-- 6044 | Headlong: A microharness for persistent agents
+- 4954 | Show HN: Aclif – Agent CLI framework: one grammar, canonical names across SaaS √
+- 6044 | Headlong: A microharness for persistent agents √
 - 6359 | AOSpec: Action and Observation Co-Speculation for Low-Latency Agent Serving
-- 7835 | WebAnything: From the Wild Web to Scalable Agent Environments
-- 9619 | Agent自演进驶入“双轨时代”！openJiuwen首发TTSE经验学习框架
+- 7835 | WebAnything: From the Wild Web to Scalab le Agent Environments
+- 7835 | WebAnything: From the Wild Web to Scalab le Agent Environments   √
+- 9619 | Agent自演进驶入“双轨时代”！openJiuwen首发TTSE经验学习框架  √
+### 人工补充：
+ 11637 | Codex、Claude Code 都卷完了，居然还能跑出黑马？整个产品，现在都可以是一个提示词 √
 
 ## rag-004 具身智能机器人
 
-- 10925 | “双十一”机器人在物流仓“埋头苦干”：昆腾动力开启具身智能规模化获客与交付阶段
-- 1677 | 香港首个真实开放场景服务机器人落地兰桂坊
-- 4198 | 优必选上榜 2026 年《财富》全球未来成长 120 强，位列全球第 11、中国企业第一
-- 5435 | Getting out of the way: my robotics crash course
-- 7730 | 全国最大规模机器人App黑客松落幕：36小时跑通16款真机应用
-- 7733 | 轻量化异构双臂 × VLA/世界模型：家庭服务具身机器人的落地实践
-- 7819 | 从学习人类到学习机器人同伴，清华大学联合无问芯穹、智元提出具身智能规模化落地新路径
-- 7825 | 瞬恒智能自研灵巧操作人形机器人SynDexy C1首次实现小批量交付
-- 798 | AI for Science开始“动手”了：机器人正式走进国家级实验室
-- 8468 | A Practical Causal Framework for Autonomous Mobile Robots: From Simulation to Real-World Human Environments
-- 9043 | I watched a humanoid robot clean my apartment. It felt like a taste of the future.
-- 9113 | 具身智能，也到了 API 时刻？
-- 9506 | Behavior Graphs: Unsupervised Graph Structures for Interpreting Robot Deployment Data
+- 10925 | “双十一”机器人在物流仓“埋头苦干”：昆腾动力开启具身智能规模化获客与交付阶段  √
+- 1677 | 香港首个真实开放场景服务机器人落地兰桂坊  √
+- 4198 | 优必选上榜 2026 年《财富》全球未来成长 120 强，位列全球第 11、中国企业第一  √
+- 5435 | Getting out of the way: my robotics crash course  √
+- 7730 | 全国最大规模机器人App黑客松落幕：36小时跑通16款真机应用  √
+- 7733 | 轻量化异构双臂 × VLA/世界模型：家庭服务具身机器人的落地实践  √
+- 7819 | 从学习人类到学习机器人同伴，清华大学联合无问芯穹、智元提出具身智能规模化落地新路径  √
+- 7825 | 瞬恒智能自研灵巧操作人形机器人SynDexy C1首次实现小批量交付  √
+- 798 | AI for Science开始“动手”了：机器人正式走进国家级实验室  √
+- 8468 | A Practical Causal Framework for Autonomous Mobile Robots: From Simulation to Real-World Human Environments  √
+- 9043 | I watched a humanoid robot clean my apartment. It felt like a taste of the future.  √
+- 9113 | 具身智能，也到了 API 时刻？  √
+- 9506 | Behavior Graphs: Unsupervised Graph Structures for Interpreting Robot Deployment   √
+### 人工补充： 11909 
 
 ## rag-005 AI 监管政策
 
-- 10488 | OpenAI, Anthropic face new oversight as New York’s AI safety law takes effect
+- 10488 | OpenAI, Anthropic face new oversight as New York’s AI safety law takes effect  √
 - 11617 | AI 硬件能玩出多少新花样？这场黑客松正在寻找 20 支开发者团队
 - 11637 | Codex、Claude Code 都卷完了，居然还能跑出黑马？整个产品，现在都可以是一个提示词
 - 11638 | DeepSeek又来掀桌子了！官方App全套能力开放API，联网搜索价格不到OpenAI、Claude的8%
-- 11639 | 马斯克喊话“真男人自己管理内存”，三十年系统老将警告：Rust 也拦不住 AI 制造复杂性
-- 11641 | AI 写得快，谁来接住生产责任
+- 11639 | 马斯克喊话“真男人自己管理内存”，三十年系统老将警告：Rust 也拦不住 AI 制造复杂性  √
+- 11641 | AI 写得快，谁来接住生产责任 √
 - 11888 | 黄仁勋被曝考虑重返英伟达担任CEO！其硅谷盟友正施压董事会；女子因拒绝给HR带咖啡被取消面试，BOSS直聘回应；李牧青出任AI公司联席CEO
 - 11890 | 豆包工作独家上线“工作台”功能，首批覆盖金融、医疗、教育等21个专业场景
 - 11904 | Uber Eats重建搜索流水线，端到端延迟降低50%
 - 11906 | DigitalOcean Managed Agents为AI智能体提供托管云基础设施
-- 11907 | Docker Sandbox Kit规范：将AI智能体权限打包为OCI镜像
-- 3566 | Towards safety cases for frontier AI training
-- 3699 | Who’s liable when AI agents go rogue?
-- 4952 | OpenAI's Misalignment Framework: A Tactical Bid to Preempt Global AI Governance
+- 11907 | Docker Sandbox Kit规范：将AI智能体权限打包为OCI镜像 √
+- 3566 | Towards safety cases for frontier AI training √
+- 3699 | Who’s liable when AI agents go rogue? √
+- 4952 | OpenAI's Misalignment Framework: A Tactical Bid to Preempt Global AI Governance √
 - 5218 | Feds Target AI Critics as "Foreign Agents"
-- 6594 | Iowa-led states ask OpenAI to keep their bots on a leash
-- 7783 | We urgently need to monitor AI agents’ actions in real time
-- 9022 | How a Blue Wave midterm might reshape the AI industry
-- 9023 | After the midterms, is the AI industry in for a rough two years?
-- 9584 | Nancy Pelosi’s replacement is ready to regulate AI
+- 6594 | Iowa-led states ask OpenAI to keep their bots on a leash √
+- 7783 | We urgently need to monitor AI agents’ actions in real time  √
+- 9022 | How a Blue Wave midterm might reshape the AI industry √
+- 9023 | After the midterms, is the AI industry in for a rough two years? （重复）
+- 9584 | Nancy Pelosi’s replacement is ready to regulate AI √
 
 ## rag-006 AI 公司融资
 
-- 10993 | 灵睿智芯完成数亿元Pre-A+轮融资，产业资本密集押注
-- 11526 | AI agent startup LangChain hits $3B valuation
+- 10993 | 灵睿智芯完成数亿元Pre-A+轮融资，产业资本密集押注  √
+- 11526 | AI agent startup LangChain hits $3B valuation  √
 - 11617 | AI 硬件能玩出多少新花样？这场黑客松正在寻找 20 支开发者团队
 - 11637 | Codex、Claude Code 都卷完了，居然还能跑出黑马？整个产品，现在都可以是一个提示词
 - 11638 | DeepSeek又来掀桌子了！官方App全套能力开放API，联网搜索价格不到OpenAI、Claude的8%
@@ -113,37 +117,37 @@
 - 11904 | Uber Eats重建搜索流水线，端到端延迟降低50%
 - 11906 | DigitalOcean Managed Agents为AI智能体提供托管云基础设施
 - 11907 | Docker Sandbox Kit规范：将AI智能体权限打包为OCI镜像
-- 4197 | 单轮23亿，累计43亿，无问芯穹刷新国产AI Infra赛道融资双重纪录
-- 4223 | 星尘智能完成新一轮融资，公司估值达150亿元
-- 4435 | OpenAI working on new $30B raise at $1.25T valuation ahead of IPO
-- 4445 | DeepSeek reportedly raises $15B days after US restrictions
-- 6900 | DeepSeek千亿融资逼近收官：结盟完美世界、中芯聚源等产业资本，募资翻倍押注具身智能
-- 6917 | 趋境科技完成 B 轮融资，半年实现超十倍速增长，加速高品质 AI Token 规模化交付
-- 7803 | Wabi, the AI agent that builds mini apps, now valued at $1.25B after latest round
-- 9019 | OpenAI reportedly raises an additional $11 billion at a $1.25 trillion valuation
+- 4197 | 单轮23亿，累计43亿，无问芯穹刷新国产AI Infra赛道融资双重纪录  √
+- 4223 | 星尘智能完成新一轮融资，公司估值达150亿元  √
+- 4435 | OpenAI working on new $30B raise at $1.25T valuation ahead of IPO   √
+- 4445 | DeepSeek reportedly raises $15B days after US restrictions   √
+- 6900 | DeepSeek千亿融资逼近收官：结盟完美世界、中芯聚源等产业资本，募资翻倍押注具身智能   √
+- 6917 | 趋境科技完成 B 轮融资，半年实现超十倍速增长，加速高品质 AI Token 规模化交付   √
+- 7803 | Wabi, the AI agent that builds mini apps, now valued at $1.25B after latest round   √
+- 9019 | OpenAI reportedly raises an additional $11 billion at a $1.25 trillion valuation   √
 
 ## rag-007 OpenAI
 
 - 10488 | OpenAI, Anthropic face new oversight as New York’s AI safety law takes effect
-- 10492 | OpenAI rolls out new business profiles, making ChatGPT just a little bit more like Google
-- 10903 | OpenAI’s quarterly revenue reportedly crosses $10B for the first time
+- 10492 | OpenAI rolls out new business profiles, making ChatGPT just a little bit more like Google   √
+- 10903 | OpenAI’s quarterly revenue reportedly crosses $10B for the first time   √
 - 10910 | Anthropic 一夜逼疯微软？Claude 杀入办公软件腹地：能自己参会、做表格、生成PPT
 - 10912 | 苹果突然永久关闭官方「支持社区」；字节即将推出个人 AI 助手；华为新品牌星芒 OSTA 曝光 | 极客早知道
 - 11403 | Will It Survive? Deciphering the Fate of AI Agent-Authored Code in Open Source
-- 11528 | ChatGPT’s new Wallet lets AI agents shop and check out for you
+- 11528 | ChatGPT’s new Wallet lets AI agents shop and check out for you   √
 - 11532 | Jensen Huang didn’t show confidence in his successor, report says
-- 11560 | OpenAI disbands its robotics team as its general models start running robots
-- 11578 | The AI graveyard: a running list of projects and startups that didn’t make it
+- 11560 | OpenAI disbands its robotics team as its general models start running robots   √
+- 11578 | The AI graveyard: a running list of projects and startups that didn’t make it   √
 - 11618 | 曝黄仁勋考虑重返英伟达担任 CEO；苹果计划明年发布首款智能眼镜；OpenAI 撤销独立机器人研究团队
 - 11638 | DeepSeek又来掀桌子了！官方App全套能力开放API，联网搜索价格不到OpenAI、Claude的8%
-- 11901 | “…and the proof is checked in Lean”
-- 3561 | Helping small businesses put AI to work
-- 3610 | OpenAI 推出个人 AI 智能体 dots；传豆包将推个人 AI 产品「Spell」；SpaceX 发射星舰成功入轨 | 极客早知道
-- 3650 | OpenAI DevDay 2026 live blog
+- 11901 | “…and the proof is checked in Lean”   √ 
+- 3561 | Helping small businesses put AI to work  √
+- 3610 | OpenAI 推出个人 AI 智能体 dots；传豆包将推个人 AI 产品「Spell」；SpaceX 发射星舰成功入轨 | 极客早知道  √
+- 3650 | OpenAI DevDay 2026 live blog   √
 - 4383 | 谁在给OpenAI供应具身数据？
-- 4438 | OpenAI makes its Jev competitor widely available as decision model competition heats up
+- 4438 | OpenAI makes its Jev competitor widely available as decision model competition heats up   √
 - 6789 | 70% of AI revenue comes from OpenAI and Anthropic [video]
-- 8622 | OpenAI president Greg Brockman says company could be IPO ready in 2027
+- 8622 | OpenAI president Greg Brockman says company could be IPO ready in 2027 √
 
 ## rag-008 DeepSeek
 
@@ -154,37 +158,37 @@
 - 11401 | A model of errors in transformers
 - 11527 | Export-banned Nvidia chips are behind China’s most powerful AI models — uh-oh, Jensen!
 - 11569 | 百度词元所发布首日：供应商暴增超100家，客户新增超1000家
-- 11576 | 突发！DeepSeek开放全家桶API
-- 11590 | Show HN: DeepSeek V3 in ~200 lines of pure Jax
+- 11576 | 突发！DeepSeek开放全家桶API √
+- 11590 | Show HN: DeepSeek V3 in ~200 lines of pure Jax  √
 - 11625 | 模型选择自由！千问办公上线Qwen4、Kimi-K3.1、GLM-5.3等10款模型
-- 11638 | DeepSeek又来掀桌子了！官方App全套能力开放API，联网搜索价格不到OpenAI、Claude的8%
-- 4160 | DeepSeek扩招！弹性计算团队大量HC，尤其需要资深工程师
-- 4341 | DeepSeek 新模型登顶开源模型榜首；国内 55% 算力用于视频和短剧？豆包发言人辟谣；微信发起公众号小说改编微短剧激励｜极客早知道
+- 11638 | DeepSeek又来掀桌子了！官方App全套能力开放API，联网搜索价格不到OpenAI、Claude的8%  √
+- 4160 | DeepSeek扩招！弹性计算团队大量HC，尤其需要资深工程师 √
+- 4341 | DeepSeek 新模型登顶开源模型榜首；国内 55% 算力用于视频和短剧？豆包发言人辟谣；微信发起公众号小说改编微短剧激励｜极客早知道 √
 - 4377 | 曝高通启动全球裁员；上线 40 天，Muse 下载量突破 1000 万次；ChatGPT 上线幻灯片工具
-- 4445 | DeepSeek reportedly raises $15B days after US restrictions
-- 6900 | DeepSeek千亿融资逼近收官：结盟完美世界、中芯聚源等产业资本，募资翻倍押注具身智能
-- 8851 | DeepSeek Harness developer preview
-- 9613 | DeepSeek Harness 日活154万，官方开始给插件作者发Token：Agent 生态要靠开发者了
+- 4445 | DeepSeek reportedly raises $15B days after US restrictions  √
+- 6900 | DeepSeek千亿融资逼近收官：结盟完美世界、中芯聚源等产业资本，募资翻倍押注具身智能  √
+- 8851 | DeepSeek Harness developer preview √
+- 9613 | DeepSeek Harness 日活154万，官方开始给插件作者发Token：Agent 生态要靠开发者了 √
 
 ## rag-009 英伟达 GPU
 
 - 10966 | Jensen Huang’s exit puts Nvidia’s support for open source in question
 - 10983 | 穿了 33 年皮衣的那个人，离开了英伟达
-- 11494 | 英伟达博客发声：她不一样，她懂显卡 ( bushi )，她懂端到端！
-- 11515 | 黄仁勋辞职，英伟达33年首换帅，市值蒸发超3万亿
+- 11494 | 英伟达博客发声：她不一样，她懂显卡 ( bushi )，她懂端到端！ √
+- 11515 | 黄仁勋辞职，英伟达33年首换帅，市值蒸发超3万亿 √
 - 11527 | Export-banned Nvidia chips are behind China’s most powerful AI models — uh-oh, Jensen!
 - 11571 | 英伟达上演“奥特曼2.0”，员工集体请愿：让老黄回家！
 - 11579 | Asian governments react to Nvidia CEO Jensen Huang’s exit
 - 11618 | 曝黄仁勋考虑重返英伟达担任 CEO；苹果计划明年发布首款智能眼镜；OpenAI 撤销独立机器人研究团队
 - 11855 | FlashSampling: Fast and Memory-Efficient Exact Sampling
 - 11888 | 黄仁勋被曝考虑重返英伟达担任CEO！其硅谷盟友正施压董事会；女子因拒绝给HR带咖啡被取消面试，BOSS直聘回应；李牧青出任AI公司联席CEO
-- 11891 | 智算接棒：物理AI的下一个风口，在于计算基础设施
-- 4423 | 欧洲 AI，等来了黄仁勋
+- 11891 | 智算接棒：物理AI的下一个风口，在于计算基础设施 √
+- 4423 | 欧洲 AI，等来了黄仁勋 √
 - 7782 | 天数智芯公布天垓300实测数据：部分推理场景达到H200水平，端侧对标Thor T5000
 - 8525 | Scheduling Data to Compute: Hierarchical Data Pipelining for LLM Training on AMD GPUs
-- 8568 | Nvidia – open-source auto-ontology
+- 8568 | Nvidia – open-source auto-ontology  √
 - 9112 | 黄仁勋承认「婚外情」，英伟达启动调查；ChatGPT 突现封号风波，200 美元 Pro 用户也遭殃；腾讯姚顺雨谈「AI 公司护城河」：在产品层，而不是模型层
-- 9526 | 黄仁勋承认出轨发全员信道歉！英伟达启动紧急调查
+- 9526 | 黄仁勋承认出轨发全员信道歉！英伟达启动紧急调查 √
 - 9549 | The race is on to sue Nvidia
 
 ## rag-010 LangGraph

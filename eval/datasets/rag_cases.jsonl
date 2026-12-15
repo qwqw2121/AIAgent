@@ -1,20 +1,20 @@
-{"id": "rag-001", "query": "大模型发布", "type": "topic", "relevant_ids": []}
-{"id": "rag-002", "query": "AI 芯片", "type": "topic", "relevant_ids": []}
-{"id": "rag-003", "query": "AI Agent 框架", "type": "topic", "relevant_ids": []}
-{"id": "rag-004", "query": "具身智能机器人", "type": "topic", "relevant_ids": []}
-{"id": "rag-005", "query": "AI 监管政策", "type": "topic", "relevant_ids": []}
-{"id": "rag-006", "query": "AI 公司融资", "type": "topic", "relevant_ids": []}
-{"id": "rag-007", "query": "OpenAI", "type": "entity", "relevant_ids": []}
-{"id": "rag-008", "query": "DeepSeek", "type": "entity", "relevant_ids": []}
-{"id": "rag-009", "query": "英伟达 GPU", "type": "entity", "relevant_ids": []}
-{"id": "rag-010", "query": "LangGraph", "type": "entity", "relevant_ids": []}
-{"id": "rag-011", "query": "让模型回答前先查资料的技术", "type": "paraphrase", "relevant_ids": []}
-{"id": "rag-012", "query": "降低大模型运行成本的方法", "type": "paraphrase", "relevant_ids": []}
-{"id": "rag-013", "query": "能自己操作电脑完成任务的 AI", "type": "paraphrase", "relevant_ids": []}
-{"id": "rag-014", "query": "用 AI 辅助写代码的工具", "type": "paraphrase", "relevant_ids": []}
-{"id": "rag-015", "query": "看图和听声音都能理解的模型", "type": "paraphrase", "relevant_ids": []}
-{"id": "rag-016", "query": "2026-10-08 AI 芯片", "type": "time", "relevant_ids": []}
-{"id": "rag-017", "query": "2026年10月8日 OpenAI", "type": "time", "relevant_ids": []}
-{"id": "rag-018", "query": "2026-10-08 大模型发布", "type": "time", "relevant_ids": []}
-{"id": "rag-019", "query": "2026-10-08 到 2026-10-10 AI Agent", "type": "time", "relevant_ids": []}
-{"id": "rag-020", "query": "2026年10月 开源模型", "type": "time", "relevant_ids": []}
+{"id": "rag-001", "query": "大模型发布", "type": "topic", "relevant_ids": [11619, 1657, 1732, 3685, 4326, 4679, 7711, 9528, 9553]}
+{"id": "rag-002", "query": "AI 芯片", "type": "topic", "relevant_ids": [10495, 10900, 3621, 4855, 5053, 6042, 6073, 6886, 7782, 9017]}
+{"id": "rag-003", "query": "AI Agent 框架", "type": "topic", "relevant_ids": [11608, 11637, 11906, 4433, 4478, 4954, 6044, 7835, 9619]}
+{"id": "rag-004", "query": "具身智能机器人", "type": "topic", "relevant_ids": [10925, 1677, 4198, 5435, 7730, 7733, 7819, 7825, 798, 8468, 9043, 9113, 9506, 11909]}
+{"id": "rag-005", "query": "AI 监管政策", "type": "topic", "relevant_ids": [10488, 11639, 11641, 11907, 3566, 3699, 4952, 6594, 7783, 9022, 9584]}
+{"id": "rag-006", "query": "AI 公司融资", "type": "topic", "relevant_ids": [10993, 11526, 4197, 4223, 4435, 4445, 6900, 6917, 7803, 9019]}
+{"id": "rag-007", "query": "OpenAI", "type": "entity", "relevant_ids": [10492, 10903, 11528, 11560, 11578, 11901, 3561, 3610, 3650, 4438, 8622]}
+{"id": "rag-008", "query": "DeepSeek", "type": "entity", "relevant_ids": [11576, 11590, 11638, 4160, 4341, 4445, 6900, 8851, 9613]}
+{"id": "rag-009", "query": "英伟达 GPU", "type": "entity", "relevant_ids": [11494, 11515, 11891, 4423, 8568, 9526]}
+{"id": "rag-010", "query": "让模型回答前先查资料的技术", "type": "paraphrase", "relevant_ids": [2465,3313,8964]}
+{"id": "rag-011", "query": "能自己操作电脑完成任务的 AI", "type": "paraphrase", "relevant_ids": [10982, 11567, 11631, 11641, 11890, 3609, 3615, 4347, 7748, 9522]}
+{"id": "rag-012", "query": "大模型量化、蒸馏和推理加速技术", "type": "paraphrase", "relevant_ids": [10871, 11438, 3839, 4899, 6181, 6261, 6326, 6770, 6950, 7331, 7408]}
+{"id": "rag-013", "query": "用 AI 辅助写代码的工具", "type": "paraphrase", "relevant_ids": [11637, 5282, 5794, 5845, 6792, 7830]}
+{"id": "rag-014", "query": "强化学习算法及应用", "type": "technical", "relevant_ids": [10460, 10824, 11427, 11886, 3721, 5126, 5393, 5915, 6055, 7370]}
+{"id": "rag-015", "query": "Transformer 注意力机制改进", "type": "technical", "relevant_ids": [10874, 11406, 11407, 11459, 11873, 4860]}
+{"id": "rag-016", "query": "混合专家 MoE 模型架构", "type": "technical", "relevant_ids": [10474, 10820, 10835, 10858, 3839, 3910, 4093, 6006, 6658, 7766, 7831, 8459, 8660, 9432]}
+{"id": "rag-017", "query": "GraphRAG 的知识图谱构建与检索", "type": "technical", "relevant_ids": [10851, 10877, 11462, 1253, 3854, 3985, 5245, 6313, 661, 7380, 8875, 8964]}
+{"id": "rag-018", "query": "向量检索中的近似最近邻算法和索引优化", "type": "technical", "relevant_ids": [10851, 11465, 3830, 4627, 5095, 5405, 8426]}
+{"id": "rag-019", "query": "retrieval augmented generation", "type": "english", "relevant_ids": [10119, 11465, 11483, 3363, 4624, 5339, 5959, 6081, 6082, 6318, 7310, 8883]}
+{"id": "rag-020", "query": "2026-10-08 到 2026-10-10 期间的 AI Agent 新闻", "type": "time", "relevant_ids": [4293, 4476, 4478]}
