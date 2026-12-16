@@ -75,7 +75,8 @@ def run():
 
     names = ["Hit@5", "MRR@5", "Recall@5", "归一化Recall@5", "Precision@5", "平均耗时(s)"]
     summary = {n: round(sum(col) / len(col), 4) for n, col in zip(names, zip(*rows))}
-    rerank = os.getenv("RERANK_ENABLED", "0")
+    rerank = os.getenv("" \
+    "0", "0")
     print(f"\nn={len(rows)}  RERANK_ENABLED={rerank}")
     for n, v in summary.items():
         print(f"{n}: {v:.3f}")

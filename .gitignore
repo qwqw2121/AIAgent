@@ -64,5 +64,9 @@ __pycache__/
 *.tar.gz
 storage/*.csv
 eval/exports/*.csv
-.env
+.csv
 .xlsx
+.env
+.deepeval/
+eval/results/
+eval/baselines/*/cases.jsonl

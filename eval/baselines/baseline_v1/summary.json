@@ -1,0 +1,28 @@
+{
+  "run": "baseline_v1",
+  "time": "2026-12-16T12:41:51",
+  "git_commit": "bd68134",
+  "git_dirty": true,
+  "config": {
+    "LLM_MODEL": "qwen4-max",
+    "EVAL_MODEL": "glm-5.4",
+    "LLM_EMBEDING": "text-embedding-v4",
+    "RERANK_ENABLED": "1",
+    "RERANK_MODEL": "qwen3.7-text-rerank"
+  },
+  "total": 3,
+  "errors": 0,
+  "tool_ok": 3,
+  "args_ok": 1,
+  "args_checked": 1,
+  "metrics": {
+    "AnswerRelevancyMetric": {
+      "mean": 1.0,
+      "n": 3
+    },
+    "FaithfulnessMetric": {
+      "mean": 1.0,
+      "n": 3
+    }
+  }
+}

@@ -582,6 +582,7 @@ async def run_agent(question: str, thread_id: str) -> dict:
             traceback.print_exc()
             result = {"answer": "服务暂时出了点问题，请稍后重试。",
                     "stop_reason": f"error:{type(e).__name__}"}
+        result["trace_id"] = root.trace_id   # 新增
         finish_trace(root, result["answer"], result["stop_reason"])
     print(f"📊 stop_reason={result['stop_reason']} 耗时={time.perf_counter() - t0:.1f}s")
     return result

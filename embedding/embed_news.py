@@ -17,7 +17,7 @@ vector_store = get_vector_store()
 # 1. 全局配置
 # =====================================================
 EMBEDDING_PROVIDER = os.getenv("EMBEDDING_PROVIDER", "online").lower()
-EMBED_MODEL = os.getenv("LLM_EMBEDING", "text-embedding-v3")
+EMBED_MODEL = os.getenv("LLM_EMBEDING", "text-embedding-v4")
 BGE_MODEL_PATH = os.getenv("BGE_MODEL_PATH", "/mnt/d/AI_Models/bge-m3")
 
 MAX_WORKERS = 5               # 并发线程数；本地模式动态降到 2

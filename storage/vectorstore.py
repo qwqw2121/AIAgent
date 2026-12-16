@@ -15,7 +15,7 @@ from embedding.vector_store import get_vector_store
 
 load_dotenv(dotenv_path=Path(__file__).parent.parent / ".env")
 
-EMBED_MODEL = str(os.getenv("LLM_EMBEDING", "text-embedding-v3")).strip()
+EMBED_MODEL = str(os.getenv("LLM_EMBEDING", "text-embedding-v4")).strip()
 API_KEY = str(os.getenv("LLM_API_KEY", "")).strip()
 
 if not API_KEY:

@@ -4,7 +4,7 @@ from typing import Optional
 from dotenv import load_dotenv
 load_dotenv()
 
-EMBED_MODEL = os.getenv("LLM_EMBEDING", "text-embedding-v3")
+EMBED_MODEL = os.getenv("LLM_EMBEDING", "text-embedding-v4")
 REQUEST_TIMEOUT = 30
 
 _online_client = None
