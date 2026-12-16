@@ -69,4 +69,4 @@ eval/exports/*.csv
 .env
 .deepeval/
 eval/results/
-eval/baselines/*/cases.jsonl
+eval/baselines/*/cases.jsonleval/results/
