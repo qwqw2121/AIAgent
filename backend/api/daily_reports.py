@@ -3,7 +3,7 @@ import json
 from datetime import datetime, timezone
 
 from fastapi import APIRouter, Depends, HTTPException, Query, Response
-
+from pipeline.utils import today
 from backend.deps import get_db
 from backend.services.daily_report_service import (
     report_response,
@@ -22,9 +22,6 @@ router = APIRouter(
 )
 
 
-def _today() -> str:
-    """项目统一使用 UTC 日期。"""
-    return datetime.now(timezone.utc).date().isoformat()
 
 
 def _load_report_json(row) -> dict:
@@ -149,11 +146,11 @@ def render_markdown(row) -> str:
 
     return "\n".join(lines).rstrip() + "\n"
 
-
+from pipeline.utils import today
 # 1. 获取 UTC 今日日报
 @router.get("/today")
 def get_today_daily_report(conn=Depends(get_db)):
-    row = fetch_report_by_date(conn, _today())
+    row = fetch_report_by_date(conn, today())
 
     if not row:
         raise HTTPException(

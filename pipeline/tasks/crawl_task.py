@@ -5,6 +5,7 @@ from pipeline.state import PipelineState, CrawlMode
 from datetime import date, timedelta
 from ingestion.backfill_crawler import run as backfill_run
 
+from pipeline.utils import today
 RSS_WINDOW_DAYS = 3  # 超过这个天数，RSS 里基本已经没有了
 
 @task(name="crawl-rss", retries=1, retry_delay_seconds=30, timeout_seconds=900)
@@ -12,7 +13,7 @@ def crawl_task(state: PipelineState) -> PipelineState:
     logger = get_run_logger()
 
     if state.run_date is not None:
-        age_days = (date.today() - state.run_date).days
+        age_days = (today() - state.run_date).days
         if age_days > RSS_WINDOW_DAYS:
             # 历史日期：RSS 抓不到，走回补爬虫（同样的 stats 结构）
             stats = backfill_run(target_date=state.run_date)

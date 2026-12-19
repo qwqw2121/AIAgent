@@ -22,7 +22,7 @@ import sys
 import time
 
 from datetime import datetime
-from zoneinfo import ZoneInfo
+from pipeline.utils import TZ as TIMEZONE
 from concurrent.futures import ThreadPoolExecutor
 
 from retrieval.query_parser import parse_query
@@ -46,7 +46,6 @@ CHANNEL_WEIGHTS = {"keyword": 1.5, "vector": 1.0}
 # 自适应时间范围
 EXPAND_DAYS = (30, 90)
 
-TIMEZONE = ZoneInfo("Asia/Shanghai")
 
 
 def _snippet(text, n: int = SNIPPET_CHARS) -> str:

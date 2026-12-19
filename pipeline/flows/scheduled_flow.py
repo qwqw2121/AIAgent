@@ -56,9 +56,7 @@ def pipeline_lock():
         f.close()
 
 
-def today_utc() -> date:
-    return datetime.now(timezone.utc).date()
-
+from pipeline.utils import today
 
 def _intraday_body(target: date):
     """抓取 -> 提取 -> 去重 -> LLM 分析(含 importance)；不生成日报"""
@@ -72,7 +70,7 @@ def _intraday_body(target: date):
 
 @flow(name="intraday-news-pipeline", log_prints=True)
 def intraday_flow(run_date: Optional[date] = None):
-    target = run_date or today_utc()
+    target = run_date or today()
     try:
         with pipeline_lock():
             print(f"[intraday] 处理 {target}（UTC 天）截至当前的新闻")
@@ -83,7 +81,7 @@ def intraday_flow(run_date: Optional[date] = None):
 
 @flow(name="morning-pipeline", log_prints=True)
 def morning_flow(backfill_days: int = 3):
-    today = today_utc()
+    today = today()
     yesterday = today - timedelta(days=1)
     problems = []
 

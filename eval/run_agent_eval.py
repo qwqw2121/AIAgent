@@ -203,10 +203,12 @@ def score(expected: dict, out: dict) -> dict:
         bad = ("error", "timeout", "circuit_open", "limit_reached")
         scores["tool_success"] = not any(t["status"] in bad for t in out["tool_status"])
 
-    for name, args in expected.get("args", {}).items():
-        scores["args_match"] = any(
-            c["name"] == name and all(c["args"].get(k) == v for k, v in args.items())
-            for c in out["calls"])
+    # 改动：按工具名嵌套的期望参数，每个工具都要匹配
+    if expected.get("args"):
+        scores["args_match"] = all(
+            any(c["name"] == name and all(c["args"].get(k) == v for k, v in args.items())
+                for c in out["calls"])
+            for name, args in expected["args"].items())
 
     if "query_contains_any" in expected:
         queries = [str(c["args"].get("query", "")) for c in out["calls"] if c["name"] == "search_news"]

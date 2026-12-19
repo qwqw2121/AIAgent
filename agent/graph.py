@@ -375,8 +375,9 @@ async def agent_node(state: MessagesState):
             content=pending, additional_kwargs={"stop_reason": "async_pending"},
         )]}
 
-    today = datetime.now(timezone.utc).date().isoformat()
-    system_text = build_agent_system_prompt(today)
+    from pipeline.utils import today
+    today_str = today().isoformat()
+    system_text = build_agent_system_prompt(today_str)
     msgs = _repair_history(_safe_trim(messages))
     response = await agent_llm.ainvoke([SystemMessage(system_text)] + _shrink(msgs))
 

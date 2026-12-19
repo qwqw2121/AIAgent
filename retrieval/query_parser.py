@@ -7,10 +7,7 @@
 
 import re
 from datetime import datetime, timedelta
-from zoneinfo import ZoneInfo
-
-
-TIMEZONE = ZoneInfo("Asia/Shanghai")
+from pipeline.utils import TZ as TIMEZONE
 
 
 # 查询中常见的无实际检索意义的词

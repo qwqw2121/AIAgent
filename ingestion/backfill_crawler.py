@@ -197,7 +197,7 @@ def run(target_date: date) -> dict:
         "per_source": per_source,
     }
 
-
+from pipeline.utils import today
 if __name__ == "__main__":
     from datetime import timedelta
-    print(run(date.today() - timedelta(days=20)))
+    print(run(today() - timedelta(days=20)))

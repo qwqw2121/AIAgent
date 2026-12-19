@@ -53,7 +53,7 @@ def quality_check_task(report_date: str):
     except Exception as e:
         logger.warning(f"质量检查执行失败（不影响日报）: {type(e).__name__}: {e}")
 
-
+from pipeline.utils import today
 @flow(
     name="daily-news-pipeline",
     log_prints=True,
@@ -63,7 +63,7 @@ def daily_flow(run_date: date = None):
     # target_date = run_date or (
     #     date.today() - timedelta(days=1)
     # )
-    target_date = run_date or (datetime.now(timezone.utc).date() - timedelta(days=1))
+    target_date = run_date or (today() - timedelta(days=1))
     print("=" * 60)
     print(f"开始处理日期：{target_date}")
     print("=" * 60)

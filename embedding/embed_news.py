@@ -275,6 +275,6 @@ def run(start_ts, end_ts, skip_test: bool = False) -> dict:
 
 
 if __name__ == "__main__":
-    from pipeline.utils import day_bounds_ts
-    s, e = day_bounds_ts((date.today() - timedelta(days=1)).isoformat())
+    from pipeline.utils import day_bounds_ts, today
+    s, e = day_bounds_ts((today() - timedelta(days=1)).isoformat())
     print(run(s, e))

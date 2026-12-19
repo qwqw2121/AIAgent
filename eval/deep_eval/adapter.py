@@ -42,6 +42,12 @@ async def _run(question):
             await graph._checkpointer_conn.close()
             graph._checkpointer_conn = None
 
+async def build_case_async(question, expected_tools):
+    result, msgs = await _run(question)
+    called = [ToolCall(name=c["name"], input_parameters=c["args"])
+              for m in msgs if isinstance(m, AIMessage) for c in m.tool_calls]
+    context = [graph._text(m.content) for m in msgs if isinstance(m, ToolMessage)]
+    return result, called, context
 
 def build_case(question, expected_tools):
     result, msgs = asyncio.run(_run(question))           # 改动
